@@ -1,0 +1,11 @@
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:#E9E9E9;font-family:'Noto Sans JP',sans-serif;color:#222222;-webkit-font-smoothing:antialiased}
+p,h1,h2,h3,h4,dl,dd,ul,ol,figure{margin:0;padding:0}
+ul,ol{list-style:none}
+a{color:inherit;text-decoration:none}
+a:hover{color:#9E2426}
+input,select,textarea,button{font-family:inherit;color:#222222}
+[id]{scroll-margin-top:110px}
+.view-sp{display:none}
+@media (max-width:767px){.view-pc{display:none}.view-sp{display:block}body{background:#FFFFFF}}
